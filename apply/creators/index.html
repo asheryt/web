@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Creator application - asherscales</title>
+    <meta name="description" content="asherscales application page for creators." />
+    <meta property="og:title" content="asherscales" />
+    <meta property="og:description" content="Proven creator growth." />
+    <link rel="icon" type="image/jpeg" href="https://ashercreates.cc/static/assets/asher/avatar.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../static/css/styles.css" />
+  </head>
+  <body class="application-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="noise" aria-hidden="true"></div>
+    <main id="main">
+      <section class="application-shell" data-flow>
+        <a class="back-link" href="../../index.html">← back to asherscales</a>
+
+        <header class="application-hero">
+          <p class="eyebrow">step 2</p>
+          <h1>Creator application</h1>
+          <p>Send the channel, stats, niche, and contact details Asher needs to review the fit.</p>
+        </header>
+
+        <div class="application-grid">
+          <aside class="application-video-card flow-card">
+            <div class="video-frame" aria-label="Application walkthrough video">
+              <video class="application-video" playsinline autoplay muted controls loop preload="auto">
+                <source src="https://files.catbox.moe/buzlmk.mp4" type="video/mp4" />
+                <a href="https://files.catbox.moe/buzlmk.mp4" target="_blank" rel="noopener">Watch the video</a>
+              </video>
+            </div>
+            <div class="review-callout">
+              <p class="callout-step">⚠️</p>
+              <p>
+                Make sure you give <strong>asherapplications@gmail.com</strong> access to your YT studio (as viewer, NOT LIMITED) or your application will NOT be accepted.
+              </p>
+            </div>
+          </aside>
+
+          <form class="application-form flow-card" data-application-form novalidate>
+            <input type="hidden" name="kind" value="creators" />
+            <input class="hidden-field" type="text" name="company_site" tabindex="-1" autocomplete="off" />
+
+            <div class="form-head">
+              <p class="eyebrow">Creator details</p>
+              <h2>Apply to scale.</h2>
+            </div>
+
+            <div class="form-grid">
+              <label class="field field-wide">
+                <span>Channel URL <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="channel_url" type="url" placeholder="https://youtube.com/@..." required data-required-message="Channel URL is required." />
+              </label>
+              <label class="field">
+                <span>TikTok</span>
+                <input name="tiktok_url" type="url" placeholder="https://www.tiktok.com/@..." pattern="https?://([^/]+\.)?tiktok\.com/.*" />
+              </label>
+              <label class="field">
+                <span>Instagram</span>
+                <input name="instagram_url" type="url" placeholder="https://www.instagram.com/..." pattern="https?://([^/]+\.)?instagram\.com/.*" />
+              </label>
+              <label class="field">
+                <span>Monthly views</span>
+                <input name="monthly_views" type="text" placeholder="100k / 3m / 10m" />
+              </label>
+              <label class="field">
+                <span>YPP status <span class="required-star" aria-hidden="true">*</span></span>
+                <select name="ypp_status" data-ypp-status required data-required-message="Choose your YPP status.">
+                  <option value="">Choose one</option>
+                  <option>No YPP</option>
+                  <option>3 mil engaged // 3K+ watch hours</option>
+                  <option>10 mil engaged // 4K+ watch hours</option>
+                </select>
+              </label>
+              <label class="field is-hidden" data-revenue-field>
+                <span>Monthly revenue average <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="monthly_revenue" type="text" placeholder="$0 / $500 / $3k" data-required-message="Monthly revenue average is required for monetized creators." />
+              </label>
+              <label class="field field-wide">
+                <span>Niche <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="niche" type="text" placeholder="Shorts niche, longform niche, or both" required data-required-message="Niche is required." />
+              </label>
+              <label class="field field-wide">
+                <span>What makes you different from other applicants? <span class="required-star" aria-hidden="true">*</span></span>
+                <em class="acceptance-note" data-acceptance-note>Asher only accepts 1-2 people each month in your current bracket.</em>
+                <textarea name="difference" rows="5" placeholder="No filler. Say why this channel can actually scale." required data-required-message="Tell Asher what makes you different from other applicants."></textarea>
+              </label>
+
+              <label class="check-row field-wide">
+                <input name="review_access_confirm" type="checkbox" required data-required-message="Confirm that asherapplications@gmail.com has Viewer access, not limited." />
+                <span>I invited asherapplications@gmail.com as Viewer only, not viewer limited. <span class="required-star" aria-hidden="true">*</span></span>
+              </label>
+
+              <div class="discord-connect field-wide" data-discord-connect>
+                <span>Discord user <span class="required-star" aria-hidden="true">*</span></span>
+                <button class="btn btn-secondary" type="button" data-discord-button data-oauth-enabled="true">
+                  Connect Discord
+                </button>
+                <p data-discord-label>Not connected yet. Status updates are sent via Discord + #applications.</p>
+                <input name="discord_user" type="hidden" />
+                <input name="discord_id" type="hidden" />
+                <input name="discord_avatar" type="hidden" />
+              </div>
+              <label class="field">
+                <span>Age</span>
+                <input name="age" type="text" placeholder="15" />
+              </label>
+              <input name="timezone" type="hidden" data-timezone />
+              <label class="field field-wide">
+                <span>Anything else?</span>
+                <textarea name="notes" rows="4" placeholder="Context, constraints, or proof links."></textarea>
+              </label>
+            </div>
+
+            <div class="application-status-card is-hidden" data-application-status hidden>
+              <strong data-status-label>Processing application</strong>
+              <p data-status-copy>Your application was sent to #applications for review.</p>
+              <p class="status-id" data-status-id></p>
+            </div>
+
+            <div class="form-actions">
+              <p class="form-warning">Using this form to troll can result in a ban.</p>
+              <p data-form-status role="status"></p>
+              <button class="btn btn-primary btn-lg" type="submit">send creator application <span aria-hidden="true">→</span></button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="../../static/js/app.js"></script>
+  </body>
+</html>

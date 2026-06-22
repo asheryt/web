@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/auth/discord", "destination": "/api/auth/discord" },
+    { "source": "/auth/discord/callback", "destination": "/api/auth/discord/callback" },
+    { "source": "/api/applications/status", "destination": "/api/applications/lookup" },
+    { "source": "/api/applications/:id/status", "destination": "/api/applications/status?id=:id" },
+    { "source": "/apply/creators", "destination": "/apply/creators/index.html" },
+    { "source": "/apply/businesses", "destination": "/apply/businesses/index.html" }
+  ]
+}

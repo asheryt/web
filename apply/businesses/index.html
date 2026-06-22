@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Business application - asherscales</title>
+    <meta name="description" content="asherscales application page for businesses and corporations." />
+    <link rel="icon" type="image/jpeg" href="https://ashercreates.cc/static/assets/asher/avatar.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../static/css/styles.css" />
+  </head>
+  <body class="application-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="noise" aria-hidden="true"></div>
+    <main id="main">
+      <section class="application-shell" data-flow>
+        <a class="back-link" href="../../index.html">← back to asherscales</a>
+
+        <header class="application-hero">
+          <p class="eyebrow">corporations & brands</p>
+          <h1>Business application</h1>
+          <p>Send brand numbers, goals, and contact details. Applications are reviewed in <strong>#applications</strong> on Discord.</p>
+        </header>
+
+        <div class="application-grid">
+          <aside class="application-video-card flow-card">
+            <div class="video-frame" aria-label="Scaling overview">
+              <span class="play-dot" aria-hidden="true">▶</span>
+            </div>
+            <div class="review-callout">
+              <p class="callout-step">01</p>
+              <p>Bring real revenue and marketing numbers. The cleaner the goals are, the faster Asher can scope a scaling plan.</p>
+            </div>
+          </aside>
+
+          <form class="application-form flow-card" data-application-form novalidate>
+            <input type="hidden" name="kind" value="businesses" />
+            <input class="hidden-field" type="text" name="company_site" tabindex="-1" autocomplete="off" />
+
+            <div class="form-head">
+              <p class="eyebrow">Business details</p>
+              <h2>Apply to scale.</h2>
+            </div>
+
+            <div class="form-grid">
+              <label class="field field-wide">
+                <span>Brand social @ (main / most popular) <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="brand_social" type="text" placeholder="@brand or @founder" required data-required-message="Brand social handle is required." />
+              </label>
+              <label class="field field-wide">
+                <span>Any other socials</span>
+                <input name="other_socials" type="text" placeholder="@tiktok, @instagram, @youtube..." />
+              </label>
+              <label class="field field-wide">
+                <span>Website link <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="website_url" type="url" placeholder="https://..." required data-required-message="Website link is required." />
+              </label>
+              <label class="field">
+                <span>Brand monthly revenue <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="monthly_revenue" type="text" placeholder="$50k / $200k / $1M+" required data-required-message="Brand monthly revenue is required." />
+              </label>
+              <label class="field">
+                <span>Revenue goal with Asher scaling <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="revenue_goal" type="text" placeholder="$500k / $2M / $10M" required data-required-message="Revenue goal is required." />
+              </label>
+              <label class="field field-wide">
+                <span>Monthly marketing budget <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="marketing_budget" type="text" placeholder="$10k / $50k / $100k+" required data-required-message="Monthly marketing budget is required." />
+              </label>
+              <label class="field field-wide">
+                <span>How did you find Asher? <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="referral_source" type="text" placeholder="Discord, YouTube, referral, etc." required data-required-message="Tell us how you found Asher." />
+              </label>
+              <label class="field">
+                <span>First name <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="first_name" type="text" placeholder="First name" required data-required-message="First name is required." />
+              </label>
+              <label class="field">
+                <span>Last name <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="last_name" type="text" placeholder="Last name" required data-required-message="Last name is required." />
+              </label>
+              <label class="field field-wide">
+                <span>Email <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="contact_email" type="email" placeholder="you@brand.com" required data-required-message="Email is required." />
+              </label>
+              <label class="field field-wide">
+                <span>Your correlation with the brand <span class="required-star" aria-hidden="true">*</span></span>
+                <input name="brand_correlation" type="text" placeholder="Founder, CMO, growth lead, agency rep..." required data-required-message="Describe your role with the brand." />
+              </label>
+              <label class="field field-wide">
+                <span>Additional information</span>
+                <textarea name="additional_info" rows="4" placeholder="Context, constraints, current campaigns, or proof links."></textarea>
+              </label>
+
+              <div class="discord-connect field-wide" data-discord-connect>
+                <span>Discord user <span class="required-star" aria-hidden="true">*</span></span>
+                <button class="btn btn-secondary" type="button" data-discord-button data-oauth-enabled="true">
+                  Connect Discord
+                </button>
+                <p data-discord-label>Not connected yet. Status updates are sent via Discord + #applications.</p>
+                <input name="discord_user" type="hidden" />
+                <input name="discord_id" type="hidden" />
+                <input name="discord_avatar" type="hidden" />
+              </div>
+              <input name="timezone" type="hidden" data-timezone />
+            </div>
+
+            <div class="application-status-card is-hidden" data-application-status hidden>
+              <strong data-status-label>Processing application</strong>
+              <p data-status-copy>Your application was sent to #applications for review.</p>
+              <p class="status-id" data-status-id></p>
+            </div>
+
+            <div class="form-actions">
+              <p class="form-warning">Using this form to troll can result in a ban.</p>
+              <p data-form-status role="status"></p>
+              <button class="btn btn-primary btn-lg" type="submit">send business application <span aria-hidden="true">→</span></button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="../../static/js/app.js"></script>
+  </body>
+</html>
